@@ -12,10 +12,6 @@
 
 [![Firebase](https://img.shields.io/badge/Firebase-12.4-FFCA28?style=for-the-badge&logo=firebase)](https://firebase.google.com/)### 🔐 Authentication
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)- PIN-based authentication system
-
-- Secure 4-digit PIN with SHA-256 hashing
-
 **A comprehensive business management system designed specifically for tea corners and small food businesses**- Local device storage with AsyncStorage
 
 - Session management and PIN setup
