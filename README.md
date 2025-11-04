@@ -14,7 +14,7 @@
 
 **A comprehensive business management system designed specifically for tea corners and small food businesses**- Local device storage with AsyncStorage
 
-- Session management and PIN setup
+- Session management 
 
 [Features](#-features) • [Installation](#-installation) • [Tech Stack](#-tech-stack) • [Documentation](#-documentation)
 
